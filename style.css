@@ -16,6 +16,11 @@ body {
     font-size: 22px;
     background-color: blanchedalmond;
 }
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
 .container {
     max-width: 1200px;
     padding: 0 15px;
@@ -43,7 +48,8 @@ header {
     font-weight: 700;
     color: white;
 }
-.header nav a:hover {
+.header nav a:hover,
+.header nav a :focus {
     color: blanchedalmond;
 }
 
@@ -55,6 +61,7 @@ header {
     display: flex;
     align-items: center;
     gap: 50px;
+    
 
 }
 .hero img {
@@ -66,32 +73,57 @@ header {
     color: rgb(113, 27, 12);
     margin-bottom: 32px;
 }
-.ingredients {
+.dough {
     padding-top: 50px;
     padding-bottom: 50px;
     background-color: rgb(255, 167, 123);
 }
-
-.ingredients__container {
+.dough__container {
 display: flex;
 align-items: center;
 justify-content: space-between;
 }
-.ingredients__title {
+.dough__title {
     color: rgb(113, 27, 12);
+    margin-bottom: 20px;
 }
+.dough-img {
+    max-width: 500px;
+}
+.dough__list {
+padding-left: 50px;
+margin-bottom: 20px;
+}
+
 
 .fillings {
     padding-top: 50px;
     padding-bottom: 50px;
+    background-color: blanchedalmond;
 }
 .fillings__container {
     display: flex;
-        align-items: center;
-        justify-content: space-between;
+    align-items: center;
+    justify-content: space-between;
 }
 .filling-title {
     color: rgb(113, 27, 12);
+    margin-bottom: 20px;
 }
-    
+.fillings-img {
+    max-width: 500px;
+}
+.filling__list {
+    padding-left: 50px;
+    margin-bottom: 20px;
+}
+
+.filling__list,
+.dough__list {
+list-style: disc;
+margin-left: 50px;
+
+}
+
+
 
